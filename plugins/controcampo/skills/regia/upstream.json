@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/uppifyagency/visual-prompt-engineering.git",
+  "commit": "62da66e6632fa2f9417f4ad47ea9a4144512c196",
+  "files": {
+    "LICENSE": "53ad612291a8b483e47c694ff0c55918f2b39026",
+    "SKILL.md": "c80dd82485bf6474960568e17dfacdd058092765",
+    "chapters/ch01-prompt-anatomy.md": "db7c389e6adb5c8142617919291bbf6f07567660",
+    "chapters/ch02-element-keyword-library.md": "e90738b3187ce0118bbb1c2623af5c8f7a08e154",
+    "chapters/ch03-parameters-iteration-troubleshooting.md": "54c159333e530e608b2fcb02379ec48c205e8f23",
+    "chapters/ch04-gpt-as-prompt-director.md": "521a7f0765df62c96f7cbac6e8d5362e80e11a70",
+    "chapters/ch05-photoreal-photography-recipes.md": "edd1efffe337a87a3dd06587e439e296696cfed3",
+    "chapters/ch06-adventure-fashion-portraiture-recipes.md": "860617a95ff9c10271239f13cb1a464b2d8182ef",
+    "chapters/ch07-sora-video-prompting.md": "6b5a008733b110c33e62e833972562c809620612",
+    "cheatsheet.md": "49ceb52f636912cf0903a18447ce1c0725e84766",
+    "glossary.md": "95e5a4aa31a2f3f08b0694f869d5ba87b71e14a7",
+    "patterns.md": "e8d63f1bc209fd622a1c82892d3f4ca6552f0945",
+    "examples/ferrari-luce-rally-s3-storyboard.md": "6eb8580e57d2b8734871eb3855fa8f8bdd45ad09"
+  }
+}

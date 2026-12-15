@@ -1,0 +1,12 @@
+{
+  "name": "controcampo",
+  "version": "0.5.6",
+  "description": "Dall’URL o dal brief a sito, moodboard, storyboard e immagini con prompt specialist. Verifica il sito nel browser e con una giuria separata.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Controcampo",
+    "shortDescription": "Uno studio creativo per il tuo sito",
+    "category": "Design",
+    "defaultPrompt": ["Rifai il sito del cliente per ottenere più richieste di appuntamento."]
+  }
+}

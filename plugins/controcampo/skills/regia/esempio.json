@@ -1,0 +1,52 @@
+{
+  "goal": "Rendere visibile la viscosità del balsamico mentre il visitatore scorre. Tre pose di studio, con possibilità di saltare direttamente alla visita.",
+  "gesture": "Scroll verticale reversibile, posa iniziale statica con movimento ridotto.",
+  "decisions": [
+    "Nove livelli descrittivi separati e vincoli finali.",
+    "Porcellana opaca, riflesso ambrato e luce radente distinguono le superfici.",
+    "Una sola variabile indipendente, il tempo di caduta.",
+    "Ogni posa ha prompt autonomo, descrizione del cambiamento e criterio di verifica.",
+    "Fotografia macro di prodotto con luce continua controllata.",
+    "Congelare il picco di tensione del collo senza scie.",
+    "Camera bloccata e solo il liquido in moto, come nello studio della goccia."
+  ],
+  "layers": {
+    "subject": "Un solo cucchiaino di porcellana color osso inclinato, con una sola goccia di aceto balsamico tradizionale appesa al bordo inferiore.",
+    "setting": "Studio immobile, fondo bruno quasi nero uniforme.",
+    "materials": "Porcellana satinata con grana finissima e balsamico molto viscoso, nero lucido con margine ambrato traslucido.",
+    "composition": "Fotografia orizzontale 3:2, macro laterale. Il cucchiaino entra dal bordo sinistro in alto, con la punta rivolta in basso a destra, il punto di ancoraggio del liquido a x 58% y 35%. Ampio spazio vuoto sotto.",
+    "light": "Un solo softbox alto a sinistra. Una striscia di luce sul bordo della ceramica e un riflesso verticale stretto sul liquido.",
+    "style": "Fotografia editoriale di prodotto realistica, istante congelato, contorni precisi.",
+    "palette": "Osso caldo, bruno e ambra su ombre profonde.",
+    "camera": "100 mm macro su treppiede fisso, fuoco sul bordo del cucchiaino, profondità di campo sufficiente per la goccia intera, flash breve."
+  },
+  "avoid": "Nessun testo, mani, schizzi, seconda goccia, cambio di inquadratura o sfocatura di movimento.",
+  "frames": [
+    {
+      "at": 0,
+      "action": "La goccia è appena formata, un pendente corto e arrotondato ancora largamente attaccato, largo circa l'8% dell'immagine. Nessun filo sottile.",
+      "check": "Una sola goccia compatta sotto il bordo, camera laterale.",
+      "prompt": "Genera una singola fotografia. Un solo cucchiaino di porcellana color osso inclinato, con una sola goccia di aceto balsamico tradizionale appesa al bordo inferiore. La goccia è appena formata, un pendente corto e arrotondato ancora largamente attaccato, largo circa l'8% dell'immagine. Nessun filo sottile. Studio immobile, fondo bruno quasi nero uniforme. Porcellana satinata con grana finissima e balsamico molto viscoso, nero lucido con margine ambrato traslucido. Fotografia orizzontale 3:2, macro laterale. Il cucchiaino entra dal bordo sinistro in alto, con la punta rivolta in basso a destra, il punto di ancoraggio del liquido a x 58% y 35%. Ampio spazio vuoto sotto. Un solo softbox alto a sinistra. Una striscia di luce sul bordo della ceramica e un riflesso verticale stretto sul liquido. Fotografia editoriale di prodotto realistica, istante congelato, contorni precisi. Osso caldo, bruno e ambra su ombre profonde. 100 mm macro su treppiede fisso, fuoco sul bordo del cucchiaino, profondità di campo sufficiente per la goccia intera, flash breve. Nessun testo, mani, schizzi, seconda goccia, cambio di inquadratura o sfocatura di movimento."
+    },
+    {
+      "at": 0.25,
+      "action": "Modifica esclusivamente la goccia facendola scendere appena più in basso. Nella fotografia di riferimento termina a y 520 su 1024. La nuova punta inferiore deve terminare a y 610 su 1024 (60% del fotogramma), non oltre. La goccia rimane molto piena, a pera, con il collo spesso 75 pixel, bulbo largo 120 pixel, centro a x 920. Niente filo sottile.",
+      "check": "Punta tra il 55% e il 65% dell'altezza, ancora un collo largo.",
+      "prompt": "Modifica la foto iniziale allegata. Mantieni identici posizione, scala e profilo della ceramica, luce e fondo. Modifica soltanto la goccia. Un solo cucchiaino di porcellana color osso inclinato, con una sola goccia di aceto balsamico tradizionale appesa al bordo inferiore. Modifica esclusivamente la goccia facendola scendere appena più in basso. Nella fotografia di riferimento termina a y 520 su 1024. La nuova punta inferiore deve terminare a y 610 su 1024 (60% del fotogramma), non oltre. La goccia rimane molto piena, a pera, con il collo spesso 75 pixel, bulbo largo 120 pixel, centro a x 920. Niente filo sottile. Studio immobile, fondo bruno quasi nero uniforme. Porcellana satinata con grana finissima e balsamico molto viscoso, nero lucido con margine ambrato traslucido. Fotografia orizzontale 3:2, macro laterale. Il cucchiaino entra dal bordo sinistro in alto, con la punta rivolta in basso a destra, il punto di ancoraggio del liquido a x 58% y 35%. Ampio spazio vuoto sotto. Un solo softbox alto a sinistra. Una striscia di luce sul bordo della ceramica e un riflesso verticale stretto sul liquido. Fotografia editoriale di prodotto realistica, istante congelato, contorni precisi. Osso caldo, bruno e ambra su ombre profonde. 100 mm macro su treppiede fisso, fuoco sul bordo del cucchiaino, profondità di campo sufficiente per la goccia intera, flash breve. Nessun testo, mani, schizzi, seconda goccia, cambio di inquadratura o sfocatura di movimento."
+    },
+    {
+      "at": 0.52,
+      "action": "La stessa goccia è ancora attaccata ma si è allungata verso il basso. Mantieni il suo volume. Crea un collo di spessore medio e un bulbo inferiore tondo. La lunghezza verticale complessiva è il doppio rispetto alla foto iniziale.",
+      "check": "Stessa punta, bulbo più basso e collo visibile, ancora continuo.",
+      "prompt": "Modifica la foto iniziale allegata. Mantieni identici posizione, scala e profilo della ceramica, luce e fondo. Modifica soltanto la goccia. Un solo cucchiaino di porcellana color osso inclinato, con una sola goccia di aceto balsamico tradizionale appesa al bordo inferiore. La stessa goccia è ancora attaccata ma si è allungata verso il basso. Mantieni il suo volume. Crea un collo di spessore medio e un bulbo inferiore tondo. La lunghezza verticale complessiva è il doppio rispetto alla foto iniziale. Studio immobile, fondo bruno quasi nero uniforme. Porcellana satinata con grana finissima e balsamico molto viscoso, nero lucido con margine ambrato traslucido. Fotografia orizzontale 3:2, macro laterale. Il cucchiaino entra dal bordo sinistro in alto, con la punta rivolta in basso a destra, il punto di ancoraggio del liquido a x 58% y 35%. Ampio spazio vuoto sotto. Un solo softbox alto a sinistra. Una striscia di luce sul bordo della ceramica e un riflesso verticale stretto sul liquido. Fotografia editoriale di prodotto realistica, istante congelato, contorni precisi. Osso caldo, bruno e ambra su ombre profonde. 100 mm macro su treppiede fisso, fuoco sul bordo del cucchiaino, profondità di campo sufficiente per la goccia intera, flash breve. Nessun testo, mani, schizzi, seconda goccia, cambio di inquadratura o sfocatura di movimento."
+    },
+    {
+      "at": 1,
+      "action": "La goccia resta appena attaccata al bordo da un filamento di balsamico molto sottile e verticale, un decimo del diametro del bulbo. Il bulbo è quasi sferico, più in basso. Lunghezza totale tripla rispetto alla foto iniziale. L'istante prima della separazione.",
+      "check": "Un unico filamento continuo e molto sottile, la posa più lunga delle quattro.",
+      "prompt": "Modifica la foto iniziale allegata. Mantieni identici posizione, scala e profilo della ceramica, luce e fondo. Modifica soltanto la goccia. Un solo cucchiaino di porcellana color osso inclinato, con una sola goccia di aceto balsamico tradizionale appesa al bordo inferiore. La goccia resta appena attaccata al bordo da un filamento di balsamico molto sottile e verticale, un decimo del diametro del bulbo. Il bulbo è quasi sferico, più in basso. Lunghezza totale tripla rispetto alla foto iniziale. L'istante prima della separazione. Studio immobile, fondo bruno quasi nero uniforme. Porcellana satinata con grana finissima e balsamico molto viscoso, nero lucido con margine ambrato traslucido. Fotografia orizzontale 3:2, macro laterale. Il cucchiaino entra dal bordo sinistro in alto, con la punta rivolta in basso a destra, il punto di ancoraggio del liquido a x 58% y 35%. Ampio spazio vuoto sotto. Un solo softbox alto a sinistra. Una striscia di luce sul bordo della ceramica e un riflesso verticale stretto sul liquido. Fotografia editoriale di prodotto realistica, istante congelato, contorni precisi. Osso caldo, bruno e ambra su ombre profonde. 100 mm macro su treppiede fisso, fuoco sul bordo del cucchiaino, profondità di campo sufficiente per la goccia intera, flash breve. Nessun testo, mani, schizzi, seconda goccia, cambio di inquadratura o sfocatura di movimento."
+    }
+  ],
+  "edit": "Mantieni identici posizione, scala e profilo della ceramica, luce e fondo. Modifica soltanto la goccia.",
+  "prompt_agent": "Esempio storico 0.5.0 da sostituire con lo specialista del progetto"
+}
