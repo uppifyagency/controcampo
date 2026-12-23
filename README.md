@@ -126,4 +126,4 @@ La versione **0.5.6 è sperimentale**. La pubblicazione del sito richiede un’a
 
 ---
 
-La skill [AI Visual Prompting di UppifyAgency](https://github.com/uppifyagency/visual-prompt-engineering/tree/62da66e6632fa2f9417f4ad47ea9a4144512c196) è inclusa con la propria [licenza MIT](plugins/controcampo/skills/ai-visual-prompting/LICENSE). Questa licenza riguarda la skill incorporata.
+La skill [AI Visual Prompting di UppifyAgency](https://github.com/uppifyagency/visual-prompt-engineering/tree/62da66e6632fa2f9417f4ad47ea9a4144512c196) è inclusa con la propria [licenza MIT](plugins/controcampo/skills/ai-visual-prompting/LICENSE). Questa licenza riguarda la skill incorporata. Il resto di Controcampo è distribuito con [licenza MIT](LICENSE).
